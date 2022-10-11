@@ -5,7 +5,7 @@ This is a little experiment to see if GitHub's documnetations are any good.
 The main goal of durer-jatekok-new is to create a framework, where the competition coud be organized in online fashion.
 
 The project is based on [Boardgame.io](https://boardgame.io) library, which allows for an easy creation of online, real time table games.
-To create functionalities nescessery for the Durer competition, a fork was created, which implement these specific functionalities. You can find the documentation of the changes [there]((TODO subpage))
+To create functionalities nescessery for the Durer competition, a fork was created, which implement these specific functionalities. You can find the documentation of the changes [there](./Dürer-Online-boardgame.io-fork)
 
 
 Important links
