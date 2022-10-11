@@ -1,15 +1,14 @@
 Welcome to the durer-jatekok-new wiki!
 ---
 
-Ez inkább egy teszt jellegű kísérlet lesz, aminek az a célja, hogy kipróbáljuk a GH alapú dokumentációt.
-A durer-jatekok célja, hogy egy keretrendszert adjanak az online fordulóhoz. 
+This is a little experiment to see if GitHub's documnetations are any good.
+The main goal of durer-jatekok-new is to create a framework, where the competition coud be organized in online fashion.
+
+The project is based on [Boardgame.io](https://boardgame.io) library, which allows for an easy creation of online, real time table games.
+To create functionalities nescessery for the Durer competition, a fork was created, which implement these specific functionalities. You can find the documentation of the changes [there]((TODO subpage))
 
 
-A projekt alapvetően a [Boardgame.io](https://boardgame.io) könyvtárra alapszik, ami segítségével egyszerűen lehet real time kollaboratív tblajátékokat létrehozni. Hogy a versenynek megfelelő formába hozzuk a könyvtárat, készült egy sajt fork, ami az online forduló specifikus funkciókat implementálja.
-Ennek a forknak a dokumnetációja [itt érhető el](TODO subpage)
-
-
-Legfontosabb linkek:
+Important links:
 ---
 * [boardgame.io fork](https://github.com/radl97/boardgame.io/tree/de1c91d37af0779c4d07223d88052dec66bf4a14)
 * [UI figma prototype](https://www.figma.com/file/F6mwxPOwlSzWHOcp9timKI/Online-fordul%C3%B3)
