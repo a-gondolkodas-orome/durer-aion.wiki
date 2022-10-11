@@ -10,5 +10,6 @@ Ennek a forknak a dokumnetációja [itt érhető el](TODO subpage)
 
 
 Legfontosabb linkek:
-[boardgame.io fork](https://github.com/radl97/boardgame.io/tree/de1c91d37af0779c4d07223d88052dec66bf4a14)
-[UI figma prototype](https://www.figma.com/file/F6mwxPOwlSzWHOcp9timKI/Online-fordul%C3%B3)
+---
+* [boardgame.io fork](https://github.com/radl97/boardgame.io/tree/de1c91d37af0779c4d07223d88052dec66bf4a14)
+* [UI figma prototype](https://www.figma.com/file/F6mwxPOwlSzWHOcp9timKI/Online-fordul%C3%B3)
