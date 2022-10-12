@@ -12,6 +12,38 @@ Games
 TODO detail other stuff handled here
 
 
+Importing teams
+---
+The registration is created at a diffrerent site, by different team. To import the user data, an interface is created. In later versions of the game, probabli an identity manager will used, instead of manual imports.
+
+Usage:
+``` bash
+node src/server.ts import \<teams.tsv> # Seeds DB
+node src/server.ts run # Runs server
+```
+For debug import use the folooving commands:
+```bash
+npx babel-node --extensions '.ts,.js' --presets @babel/preset-env,@babel/preset-typescript src/server.ts <args>
+```
+'teams.tsv' format: records separated by new lines, columns separated by tabulators
+First line is a column header, and it is ignored, the data categories are:
+* Teamname: `unicode string`
+* Category : `string` 'C' | 'D' | 'E' 
+* Email: `string` all of the emails associated with the team, comma separated 
+* ID : `string` (optional) internal user id
+* Login Code :`string` (optional) login code to send out in emails multidecimal number in readable  format
+* Other : `string` (optional) additional informations comma separated, to help identifying the teams for admin users
+
+Example file:
+```
+Teamname, Category, Email, ID, Login Code,Other
+Alabard\<TAB>C\<TAB>alabard@gmail.com\<TAB>\<TAB>\<TAB>
+```
+The file is written back with the generated ID and Login Code
+```
+Alabard\<TAB>C\<TAB>alabard@gmail.com\<TAB>123456-12345678-123456\<TAB>111-2222-333\<TAB>
+```
+
 `teamState`
 ---
 ``matchID`` is for backend to track wich match the user belongs to.
