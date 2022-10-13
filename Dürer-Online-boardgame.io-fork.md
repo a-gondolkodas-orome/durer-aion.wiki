@@ -74,6 +74,7 @@ teamState: {
   "strategy": {
     //"FINISHED","IN PROGRESS"
     "state": "IN PROGRESS",
+    "gamename": "tic-tac-toe",
     "startAt": "2022-10-09 13:28:00Z01:00:00",
     "endAt": "2022-10-09 13:28:00Z01:00:00",
     "matchID": "RANDOM"
