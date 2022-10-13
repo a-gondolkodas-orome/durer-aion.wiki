@@ -36,7 +36,7 @@ First line is a column header, and it is ignored, the data categories are:
 
 Example file:
 ```
-Teamname, Category, Email, ID, Login Code,Other
+Teamname, Category, Email, Other, ID, Login Code,
 Alabard\<TAB>C\<TAB>alabard@gmail.com\<TAB>\<TAB>\<TAB>
 ```
 The file is written back with the generated ID and Login Code
