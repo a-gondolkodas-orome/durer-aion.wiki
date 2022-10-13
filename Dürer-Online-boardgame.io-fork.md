@@ -61,7 +61,9 @@ A challange can have two different ``states``:
 ```
 teamState: {
   "name": "Valami Únikód árvíztűrő tükörfúrógép",
-  "playerName": "ekezet nelkul valami csapatnev esetleg",
+  "playerName": "ekezet nelkul valami csapatnev esetleg"
+  "
+  "category": "kategóia"
   "credentials": "random generált cucc, a matchhez bejelentkezett játékos",
   "relay": {
     //"FINISHED","IN PROGRESS"
