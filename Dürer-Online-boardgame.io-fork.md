@@ -20,11 +20,13 @@ The endpoints use GUID as
 
 Importing teams
 ---
-The registration is created at a diffrerent site, by different team. To import the user data, an interface is created. In later versions of the game, probabli an identity manager will used, instead of manual imports.
+The registration is created at a diffrerent site, by different team. To import the user data, an interface is created. In later versions of the game, probably an identity manager will be used, instead of manual imports.
 
-Usage:
+Usage on teh backend docker image or representative backend deployment in cmd:
 ```bash
 npx babel-node --extensions '.ts,.js' --presets @babel/preset-env,@babel/preset-typescript src/server.ts <args>
+# or instead you can use the shell script:
+./import_teams.sh <filename.tsv>
 ```
 'teams.tsv' format: records separated by new lines, columns separated by tabulators
 First line is a column header, and it is ignored, the data categories are:
