@@ -23,11 +23,6 @@ Importing teams
 The registration is created at a diffrerent site, by different team. To import the user data, an interface is created. In later versions of the game, probabli an identity manager will used, instead of manual imports.
 
 Usage:
-``` bash
-node src/server.ts import \<teams.tsv> # Seeds DB
-node src/server.ts run # Runs server
-```
-For debug import use the folooving commands:
 ```bash
 npx babel-node --extensions '.ts,.js' --presets @babel/preset-env,@babel/preset-typescript src/server.ts <args>
 ```
