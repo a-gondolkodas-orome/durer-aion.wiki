@@ -12,6 +12,12 @@ Games
 TODO detail other stuff handled here
 
 
+Interfaces
+---------
+![image](https://user-images.githubusercontent.com/33357968/195976456-18c55d4a-1a83-43f8-884b-06326e628025.png)
+The endpoints use GUID as 
+
+
 Importing teams
 ---
 The registration is created at a diffrerent site, by different team. To import the user data, an interface is created. In later versions of the game, probabli an identity manager will used, instead of manual imports.
