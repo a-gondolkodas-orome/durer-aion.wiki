@@ -14,8 +14,10 @@ TODO detail other stuff handled here
 
 Interfaces
 ---------
-![image](https://user-images.githubusercontent.com/33357968/195976456-18c55d4a-1a83-43f8-884b-06326e628025.png)
-The endpoints use GUID as 
+![image](https://user-images.githubusercontent.com/33357968/196274466-806add86-a993-4079-b303-01cec6ca40c1.png)
+The endpoints use GUID as an in URL token to authenticate. 
+The /team/{{GUID}} endpoint returns the teamState object, nescesseery for the UI.
+There are react components to create boards and clients automaticly from the `matchID`, and `category` properties.
 
 
 Importing teams
