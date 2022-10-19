@@ -83,11 +83,11 @@ npx babel-node --extensions '.ts,.js' --presets @babel/preset-env,@babel/preset-
 ```
 'teams.tsv' format: records separated by new lines, columns separated by tabulators
 First line is a column header, and it is ignored, the data categories are:
-* Teamname: `unicode string`
-* Category : `string` 'C' | 'D' | 'E' 
-* Email: `string` all of the emails associated with the team, comma separated 
-* ID : `string` (optional) internal user id
-* Login Code :`string` (optional) login code to send out in emails multidecimal number in readable  format
+* Teamname: `unicode string` (required)
+* Category : `string` 'C' | 'D' | 'E'  (required)
+* Email: `string`(requied for convinience, backend doesn't uses this data) all of the emails associated with the team, comma separated 
+* ID : `string` (optional, will be filled) internal user id 
+* Login Code :`string` (optional, will be filled) login code to send out in emails multidecimal number in readable  format
 * Other : `string` (optional) additional informations comma separated, to help identifying the teams for admin users
 
 Example file:
