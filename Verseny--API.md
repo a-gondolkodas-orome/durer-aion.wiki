@@ -21,6 +21,7 @@ A match is allowed to start if:
 * based on `teamState` the match is not yet started.
 * based on `teamState` the players are not in an active match
 * based on server time they are in the competition time window. THIS NOT IMPLEMENTED YET.
+
 Match information is stored primaly inside `teamState`
 ## Endpoints:
 ### `/team/join/<join code>`
