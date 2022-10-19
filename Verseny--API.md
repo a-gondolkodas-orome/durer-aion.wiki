@@ -11,6 +11,56 @@ Games
 -----
 TODO detail other stuff handled here
 
+# TEAM API
+
+## Game finalising
+A match is considered stale, is based on the `teamState` proerties, the match time is over, but the match is not closed yet.
+Stale matches are checked on every interaction with matches. Matches are automaticly closed, when a match reashea the gameOver state.
+## Allowed to start
+A match is allowed to start if:
+* based on `teamState` the match is not yet started.
+* based on `teamState` the players are not in an active match
+* based on server time they are in the competition time window. THIS NOT IMPLEMENTED YET.
+Match information is stored primaly inside `teamState`
+## Endpoints:
+### `/team/join/<join code>`
+Request a team GUID, based on the join code.
+returns a single guid string.:
+```ts
+GUID:string
+```
+warning: This interface will be modified, to return json
+
+### `/team/<GUID>`
+Checks if there is a stale match, and modifies the game state to be finished if so.
+returns the `teamState` corresponding to team `GUID`.
+
+returns a `teamState` object:
+```ts
+team:teamState
+```
+may returns `Error 404` if team `GUID`is not found.
+### `/team/<GUID>/relay/play`
+Checks if there is a stale match, and modifies the game state to be finished if so.
+Checks if the team is allowed to strat the game. If not, returns `Error 403`
+Chreates a relay game, initialises the game timer, joins bots automaticly.
+retruns:
+```ts
+{matchID:string}
+```
+### `/team/<GUID>/relay/result`
+returns: `ERROR 501` Not implemented
+
+### `/team/<GUID>/strategy/play`
+Checks if there is a stale match, and modifies the game state to be finished if so.
+Checks if the team is allowed to strat the game. If not, returns `Error 403`
+Chreates a strategy game, initialises the game timer, joins bots automaticly.
+retruns:
+```ts
+{matchID:string}
+```
+### `/team/<GUID>/strategy/result`
+returns: `ERROR 501` Not implemented
 
 Interfaces
 ---------
