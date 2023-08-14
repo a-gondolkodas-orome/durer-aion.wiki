@@ -1,5 +1,14 @@
 Endpoints:
-All admin endpints use basic auth autorizations.
+All admin endpints use basic auth autorizations,used like this:
+```ts
+  fetch('/team/admin', {
+    headers: {
+      'Authorization': `BASIC ${base64encode(`${user}:${password}`)}`
+    }
+  });
+```
+
+
 ### `/team/admin/filter?filter=<search words>`
 Returns the list od full teamState where `search words` are found in the teamStates `other` field
 ### `/team/admin/<match ID>/logs`
@@ -10,12 +19,3 @@ Returns the match state
 Returns the match metadata
 ### `/team/admin/all`
 Returns all teams in the TeamObject format
-
-
-```ts
-  fetch('/team/admin', {
-    headers: {
-      'Authorization': `BASIC ${base64encode(`${user}:${password}`)}`
-    }
-  });
-```
