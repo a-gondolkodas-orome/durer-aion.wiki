@@ -8,6 +8,9 @@ Returns the logs for the match
 Returns the match state
 ### `/team/admin/<match ID>/metadata`
 Returns the match metadata
+### `/team/admin/all`
+Returns all teams in the TeamObject format
+
 
 ```ts
   fetch('/team/admin', {
