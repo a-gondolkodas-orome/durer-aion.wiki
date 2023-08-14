@@ -1,5 +1,5 @@
 Endpoints:
-All admin endpints use basic auth autorizations,used like this:
+All admin endpoints use basic auth autorizations,used like this:
 ```ts
   fetch('/team/admin', {
     headers: {
