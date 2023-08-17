@@ -23,7 +23,7 @@ docker-compose up --build
 
 You should be up and running the application on `localhost`.
 
-# Importing teams
+## Importing teams
 
 On linux/unix
 ```bash
@@ -34,7 +34,7 @@ On Windows
 .\import_teams.ps1 test.tsv
 ```
 
-# Reload frontend manually
+## Reload frontend manually
 
 ```
 npm run build
@@ -42,7 +42,7 @@ npm run build
 
 ...and reload page
 
-# Backend reloads automatically
+## Backend reloads automatically
 
 :)
 
