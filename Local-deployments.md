@@ -1,4 +1,4 @@
-## Requirements
+# Requirements
 
 - [Node.js](https://nodejs.org/) version 16 or above (which can be checked by running `node -v`).
 - [Docker](https://www.docker.com/)
