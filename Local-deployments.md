@@ -23,7 +23,7 @@ docker-compose up --build
 
 You should be up and running the application on `localhost`.
 
-## Importing teams {#team-import}
+## Importing teams
 
 On linux/unix
 ```bash
@@ -59,7 +59,7 @@ Both frontend and server auto-reloads.
 sudo docker run -it --rm -e POSTGRESQL_PASSWORD=postgres -p 127.0.0.1:5432:5432 bitnami/postgresql
 ```
 
-- After that you should import teams (see [earlier](#team-import)).
+- After that you should import teams (see [earlier](#importing-teams)).
 
 - You should create an `.env.local` file (see `.env.local.sample`).
 
