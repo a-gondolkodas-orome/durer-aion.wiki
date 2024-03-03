@@ -55,3 +55,7 @@ When competition time is open, they are presented with a *Splash* page, where th
 
 After they finished all of the challenges, or the competition time period is closed, they presented a final results page, with optional staistical infomrations.
 
+### Links
+UI: https://www.figma.com/file/F6mwxPOwlSzWHOcp9timKI/Online-fordul%C3%B3
+
+Workflow: https://www.figma.com/file/Zhey0CniYJh9CHS3nkxFJt/Online-Fordul%C3%B3-Flowchart?node-id=0:1
