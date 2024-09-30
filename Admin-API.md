@@ -8,6 +8,8 @@ All admin endpoints use basic auth autorizations,used like this:
   });
 ```
 
+TODO: Probably move it to the swagger?
+
 
 ### `/team/admin/filter?filter=<search words>`
 Returns the list od full teamState where `search words` are found in the teamStates `other` field
