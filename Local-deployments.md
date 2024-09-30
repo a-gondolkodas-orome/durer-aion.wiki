@@ -95,6 +95,8 @@ We have a couple tests, run them with:
 npx react-scripts test
 ```
 
+You can also run a single file by specifying the file at the end, i.e. `npx react-scripts test path/to/file`,
+
 ## Debugging Frontend
 
 If you want to use the Debugger to debug frontend code, you can use the `Debug Frontend` option.
