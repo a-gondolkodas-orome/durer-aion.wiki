@@ -89,6 +89,12 @@ If you want to debug the server then instead of running `npm run dev:server` go 
 
 ## Testing
 
+We have a couple tests, run them with:
+
+```
+npx react-scripts test
+```
+
 ## Debugging Frontend
 
 If you want to use the Debugger to debug frontend code, you can use the `Debug Frontend` option.
