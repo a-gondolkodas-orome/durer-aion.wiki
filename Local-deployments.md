@@ -87,6 +87,7 @@ If you want to debug the server then instead of running `npm run dev:server` go 
 
 ![image](https://github.com/a-gondolkodas-orome/durer-aion/assets/22480910/20fcba7b-148b-41c4-988d-83f9174708f5)
 
+## Testing
 
 ## Debugging Frontend
 
