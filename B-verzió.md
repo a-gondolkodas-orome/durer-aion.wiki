@@ -20,6 +20,6 @@ Jó lenne, ha benne lenne bármi hasznos adat (pl. belépési kód) az URL-ben (
 	"Effect": "Allow",
 	"Principal": "*",
 	"Action": "s3:PutObject",
-	"Resource": "arn:aws:s3:::adamprobalkozik/titok/**"
+	"Resource": "arn:aws:s3:::<BUCKETNAME>/<FOLDER>/**"
  },
 ```
