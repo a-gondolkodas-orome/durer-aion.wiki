@@ -11,3 +11,15 @@
 Máshogy is lehet, automatizálva, háttérbe tenni ezeket a cuccokat. Alternatíva, hogy minden field hidden, és a submit gomb mindig elküldi a hidden field állapotát.
 
 Jó lenne, ha benne lenne bármi hasznos adat (pl. belépési kód) az URL-ben (`key`), és valami random adat (ha újra megnyitják, ídéká)
+
+## S3 storage
+
+```
+{
+	"Sid": "TitokAccess",
+	"Effect": "Allow",
+	"Principal": "*",
+	"Action": "s3:PutObject",
+	"Resource": "arn:aws:s3:::adamprobalkozik/titok/**"
+ },
+```
