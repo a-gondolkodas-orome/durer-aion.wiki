@@ -14,6 +14,8 @@ Jó lenne, ha benne lenne bármi hasznos adat (pl. belépési kód) az URL-ben (
 
 ## S3 storage
 
+In AWS S3 storage you have to use the following statement in bucket policy:
+
 ```
 {
 	"Sid": "TitokAccess",
@@ -23,3 +25,8 @@ Jó lenne, ha benne lenne bármi hasznos adat (pl. belépési kód) az URL-ben (
 	"Resource": "arn:aws:s3:::<BUCKETNAME>/<FOLDER>/**"
  },
 ```
+
+Furthermore use the following settings:
+
+![image](https://github.com/user-attachments/assets/fcd17e29-14bf-483d-8502-baa05969ff0b)
+
