@@ -1,1 +1,2 @@
-Email in team data: what is the purpose of it? Maybe send emails?
+- Email in team data: what is the purpose of it? Maybe send emails?
+- Use context instead of passing variables through common-frontend.
