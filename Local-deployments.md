@@ -1,3 +1,5 @@
+> ⚠️ **Outdated — kept for history.** Running the project is documented in the [README](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md): [Getting Started](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#getting-started) (the stack in four commands, and [without docker](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#running-it-without-docker-except-the-database)), [The checks CI runs](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#the-checks-ci-runs) for tests, and [Debugging](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#debugging). For a first change, see [CONTRIBUTING.md](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/CONTRIBUTING.md). The commands below (react-scripts, Node 16, `docker-compose`) no longer work.
+
 # Requirements
 
 - [Node.js](https://nodejs.org/) version 16 or above (which can be checked by running `node -v`).
