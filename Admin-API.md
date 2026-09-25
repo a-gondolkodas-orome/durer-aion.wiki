@@ -1,3 +1,5 @@
+> ⚠️ **Outdated.** The endpoint list lives in [`swagger.yaml`](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/swagger.yaml); using the admin pages is in README § [Operations → Admin](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#admin). The match endpoints below are now under `/game/admin/...`.
+
 Endpoints:
 All admin endpoints use basic auth autorizations,used like this:
 ```ts
