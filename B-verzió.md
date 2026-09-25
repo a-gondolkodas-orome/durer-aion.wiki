@@ -1,3 +1,5 @@
+> ℹ️ The dry run's S3 settings (`VITE_S3_*`) go in `apps/offline-frontend/.env` — see README § [The other sites](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#the-other-sites) and § [Configuration](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#configuration-you-may-want-to-change).
+
 Így kell feltölteni a kecskepornót. NE random küldözgesd ide-oda, mert Laci S3 bucketje, és publikus elérésű! (feltöltésre, legalábbis)
 
 ```
