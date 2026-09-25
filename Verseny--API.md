@@ -1,3 +1,5 @@
+> ⚠️ **Partly outdated.** Current endpoints: [`swagger.yaml`](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/swagger.yaml). Importing teams: README § [Operations → Admin](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md#admin) and DEPLOYMENT.md § [7. Import the teams](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/DEPLOYMENT.md#7-import-the-teams). The `teamState` design notes below are still useful background.
+
 boardgame.io fork
 ---
 The original boradgame.io is forked to be able to create fixed lobbies with bots(, and hookers).
