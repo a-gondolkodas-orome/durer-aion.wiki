@@ -1,7 +1,7 @@
-Welcome to the durer-jatekok-new wiki!
+Welcome to the durer-aion wiki!
 ---
 
-> ℹ️ Setup, operations and deployment live in the repo: [README](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md), [CONTRIBUTING](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/CONTRIBUTING.md), [DEPLOYMENT](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/DEPLOYMENT.md). This wiki holds background and design notes and may be out of date.
+> ℹ️ Setup, operations and deployment live in the repo: [README](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/README.md), [CONTRIBUTING](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/CONTRIBUTING.md), [DEPLOYMENT](https://github.com/a-gondolkodas-orome/durer-aion/blob/main/docs/DEPLOYMENT.md). This wiki holds background and design notes and may be out of date.
 
 This is a little experiment to see if GitHub's documnetations are any good.
 The main goal of durer-jatekok-new is to create a framework, where the competition coud be organized in online fashion.
